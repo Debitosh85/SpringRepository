@@ -1,0 +1,61 @@
+package com.nt.repository;
+
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Modifying;
+import org.springframework.data.jpa.repository.Query;
+
+import com.nt.entity.Actor;
+
+import jakarta.transaction.Transactional;
+
+public interface IActorRepository extends JpaRepository<Actor,Integer> {
+	
+	/*
+	 * @Query("from Actor where fee>=1 and   fee<=?2  order by aname asc") public
+	 * List<Actor> showActorsByFee(double start,double end);
+	 */
+	
+	@Query("from Actor where fee>=:start  and  fee<=:end order by aname asc")
+	public List<Actor> showActorsByFee(double start,double end);
+	
+	
+	//Bulk Select Scalar Query specific multiple col Values
+	@Query ("from Actor where category in(:cat1,:cat2,:cat3) ")
+	public List<Actor> showActorsByCategories(String cat1,String cat2,String cat3);
+	
+	//Bulk  Select Scalar Query getting specific Multiple col values
+	@Query ("select aid,aname,category from Actor where category in(:cat1,:cat2,:cat3)")
+	public List<Object[]> showActorsDataByCategories(String cat1,String cat2,String cat3);
+	
+	//Bulk Select Scalar Query getting Specific single col value
+	@Query("select fee from Actor where category in(:cat1,:cat2,:cat3)")
+	public List<Double> showActorsFeeByCategories(String cat1,String cat2,String cat3);
+	
+	//Single Record Entity Select Query
+	@Query("from Actor where aname=:name")
+	public Actor fetchActorByName(String name );
+	
+	//Single Record Scalar Select Query(multiple column Values)
+	@Query("select aid,aname,category from Actor where aname=:name")
+	public Object fetchActorDataByName(String name);
+	
+	@Query("select fee from Actor where aname=:name")
+	public Double fetchActorFeeByName(String name);
+	
+	//aggregate function calls
+	@Query("select count(distinct category) from Actor")
+	public long getUniqueActorCategoryCount();
+	
+	@Query("select count(*),avg(fee),max(fee),min(fee),sum(fee) from Actor")
+	public Object showActorAggregateDate();
+	
+	//HQL/JPQL non select Queries
+	@Query("update Actor set fee=fee+(:hikePercent/100.0)where category in(;cat1,:cat2)")
+	@Modifying
+	@Transactional
+	public int updateActorsFeeByCategories(String cat1,String cat2,double hikePercenet);
+	
+}

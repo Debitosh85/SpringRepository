@@ -1,0 +1,2 @@
+->Any Persistence Opeartion Performed on Parent object will also be 
+  Propagated to child Object. by using CasCadeType.ALL if we Using that functionality in both Side .

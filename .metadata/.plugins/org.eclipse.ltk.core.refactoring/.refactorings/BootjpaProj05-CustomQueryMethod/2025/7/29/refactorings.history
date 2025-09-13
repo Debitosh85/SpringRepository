@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.nt.entity&apos; to &apos;BootjpaProj10-CallingOraclePlSqlProcedure/src/main/java&apos;&#x0D;&#x0A;- Original project: &apos;BootjpaProj05-CustomQueryMethod&apos;&#x0D;&#x0A;- Destination element: &apos;BootjpaProj10-CallingOraclePlSqlProcedure/src/main/java&apos;&#x0D;&#x0A;- Original element: &apos;BootjpaProj05-CustomQueryMethod/src/main/java/com.nt.entity&apos;" description="Copy package" destination="=BootjpaProj10-CallingOraclePlSqlProcedure/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nt.entity" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1752556191345" version="1.0"/>
+</session>

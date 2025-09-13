@@ -1,0 +1,4 @@
+#Tomcat publish data
+#Sun Aug 17 13:26:35 IST 2025
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\dell\\.m2\\repository\\org\\apache\\tomcat\\tomcat-jasper-el\\11.0.10\\tomcat-jasper-el-11.0.10.jar=WEB-INF/lib/tomcat-jasper-el-11.0.10.jar
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\dell\\.m2\\repository\\org\\apache\\tomcat\\tomcat-jasper\\11.0.10\\tomcat-jasper-11.0.10.jar=WEB-INF/lib/tomcat-jasper-11.0.10.jar

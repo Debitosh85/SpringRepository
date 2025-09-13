@@ -1,0 +1,24 @@
+spring.application.name=BootjpaProj03-JPARepository
+
+#DataSource Configuration
+#spring.datasource.driver-class-name=oracle.jdbc.OracleDriver
+#spring.datasource.url=jdbc:oracle:thin:@localhost:1521:orcl
+#spring.datasource.username=system
+#spring.datasource.password=debitosh
+
+#JPA-Hibernate Properties
+#spring.jpa.database-platform=org.hibernate.dialect.OracleDialect
+#spring.jpa.show-sql=true
+#spring.jpa.hibernate.ddl-auto=update
+
+
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.url=jdbc:mysql:///Debitosh
+spring.datasource.username=root
+spring.datasource.password=debitosh
+
+spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
+spring.jpa.show-sql=true
+spring.jpa.hibernate.ddl-auto=update
+
+

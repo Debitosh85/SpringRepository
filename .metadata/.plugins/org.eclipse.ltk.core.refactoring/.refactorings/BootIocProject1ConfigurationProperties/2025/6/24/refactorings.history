@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.example.main&apos; to &apos;com.nt&apos;&#x0D;&#x0A;- Original project: &apos;BootIocProject1ConfigurationProperties&apos;&#x0D;&#x0A;- Original element: &apos;BootIocProject1ConfigurationProperties/src/main/java/com.example.main&apos;&#x0D;&#x0A;- Renamed element: &apos;BootIocProject1ConfigurationProperties/src/main/java/com.nt&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update fully qualified names in &apos;*&apos; files&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.example.main&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.main" name="com.nt" patterns="*" qualified="true" references="true" stamp="1749488863411" textual="false" version="1.0"/>
+</session>

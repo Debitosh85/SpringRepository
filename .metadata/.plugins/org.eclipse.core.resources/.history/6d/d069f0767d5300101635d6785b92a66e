@@ -1,0 +1,125 @@
+package com.nt.runners;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.stereotype.Component;
+
+import com.nt.entity.Actor;
+import com.nt.service.IActorMgmtService;
+
+@Component
+public class CrudeRepositoryTestRunner implements CommandLineRunner {
+
+	@Autowired
+	private IActorMgmtService actorService;
+
+	@Override
+	public void run(String... args) throws Exception {
+
+//		try {
+//			Actor actor = new Actor();
+//			actor.setAname("raja");
+//			actor.setAddress("Odisha");
+//			actor.setCategory("hero");
+//			actor.setFee(90000.0);
+//			
+//			//invoke the method
+//			String msg = actorService.registerActor(actor);
+//			System.out.println(msg);
+//			
+//		}
+//		catch(Exception e) {
+//			e.printStackTrace();
+//		}
+
+		/*
+		 * try { Actor actor1 = new Actor("Rk Singh", "mumbai", "hero", 90000.0); Actor
+		 * actor2 = new Actor("Rk Kappor", "mumbai", "hero", 120000.0); Actor actor3 =
+		 * new Actor("Sahid", "mumbai", "hero", 100000.0); String msg =
+		 * actorService.registerActors(List.of(actor1, actor2, actor3));
+		 * System.out.println(msg);
+		 * 
+		 * } catch (Exception e) { e.printStackTrace();
+		 * 
+		 * }
+		 */
+
+//		try {
+////			String msg = actorService.isActorExist(1021);
+////			System.out.println(msg);
+////		}
+////		catch(Exception e) {
+////			e.printStackTrace();
+////		}
+
+		/*
+		 * try { Iterable<Actor>list = actorService.showAllActors();
+		 * list.forEach(System.out::println); System.out.println("===============");
+		 * list.forEach(actor->System.out.println());
+		 * 
+		 * } catch(Exception e) { e.printStackTrace(); }
+		 * 
+		 */
+		/*
+		 * try { Iterable<Actor> list = actorService.showActorsById(List.of(101, 102,
+		 * 103, 899, 999));// not cant be takes as Collection Value due to null is not
+		 * allowed by of() method list.forEach(System.out::println); } catch (Exception
+		 * e) { e.printStackTrace(); }
+		 */
+		
+		/*
+		 * try { Optional <Actor> opt = actorService.showActorById(102);
+		 * if(opt.isPresent()) { System.out.println("Actor Details are"+ opt.get()); }
+		 * else { System.out.println("Actor not Found"); }
+		 * 
+		 * } catch(Exception e) { e.printStackTrace(); }
+		 */
+		
+		/*
+		 * try {
+		 * 
+		 * Actor actor = actorService.findActorById(102); System.out.println(actor);
+		 * 
+		 * 
+		 * }catch(Exception e) { e.printStackTrace();
+		 * 
+		 * }
+		 */
+		/*
+		 * try { Actor actor = actorService.fetchActorByid(1020);
+		 * System.out.println(actor);
+		 * 
+		 * } catch(Exception e) { e.printStackTrace(); }
+		 */
+		
+		/*
+		 * try { String msg = actorService.updateActorfee(52, 10.0f);
+		 * System.out.println(msg); } catch(Exception e) { e.printStackTrace(); }
+		 */
+		
+		/*
+		 * try { Actor actor = new
+		 * Actor(1071,"Anubhab","Bhubaneswar","Villain",54545.55); String msg =
+		 * actorService.registerUpdateActor(actor); System.out.println(msg); }
+		 * 
+		 * catch(Exception e){ e.printStackTrace(); }
+		 */
+		
+		/*
+		 * try { String msg = actorService.removeActorByid(102);
+		 * System.out.println(msg); } catch(Exception e) { e.printStackTrace(); }
+		 */
+		try {
+			Actor actor = new Actor(103,"xxx",null,null,null);
+			String msg = actorService.removeActor(actor);
+			System.out.println(msg);
+		}
+		catch(Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+}

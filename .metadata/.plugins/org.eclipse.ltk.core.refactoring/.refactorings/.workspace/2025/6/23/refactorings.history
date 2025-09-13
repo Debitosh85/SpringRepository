@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;iocproj01-Dependencyinjection-1&apos; to &apos;iocproj01-Miniproject&apos;" description="Rename resource &apos;iocproj01-Dependencyinjection-1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/iocproj01-Dependencyinjection-1" name="iocproj01-Miniproject" stamp="1748946933260" updateReferences="true"/>&#x0A;<refactoring comment="Delete resource &apos;iocproj01-Miniproject&apos;" deleteContents="false" description="Delete resource &apos;iocproj01-Miniproject&apos;" element1="/iocproj01-Miniproject" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1748949303404"/>
+</session>

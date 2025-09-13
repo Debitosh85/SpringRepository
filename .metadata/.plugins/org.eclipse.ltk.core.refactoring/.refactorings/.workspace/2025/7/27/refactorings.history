@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;BootjpaProj04-CustomJpaRepositoryMethod&apos; to &apos;BootjpaProj04-CustoomFinderMethod&apos;&#x0D;&#x0A;- Original element: &apos;BootjpaProj04-CustomJpaRepositoryMethod&apos;&#x0D;&#x0A;- Renamed element: &apos;BootjpaProj04-CustomJpaRepositoryMethod&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;BootjpaProj04-CustomJpaRepositoryMethod&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=BootjpaProj04-CustomJpaRepositoryMethod" name="BootjpaProj04-CustoomFinderMethod" references="true" stamp="1751514304363" version="1.0"/>
+</session>
